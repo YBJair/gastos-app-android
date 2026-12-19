@@ -1,3 +1,9 @@
+App creada como utilidad portátil de otra aplicación para escritorio:
+
+https://github.com/YBJair/AppGestionGastos
+
+Ambas IA slop para uso personal, no recomendado su uso ya que está hecha a medida de un único individuo
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
